@@ -2,7 +2,6 @@
   "name": "AURA-1 Ambient Synthesizer",
   "short_name": "AURA-1",
   "description": "AURA-1 generative ambient synthesizer emulator for the M-VAVE FM-1 (built on fm1-amb)",
-  "id": "./",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
